@@ -1615,4 +1615,24 @@ header nav ul {
   margin-top: 0;
 }
 
+ .container_06 {
+    position: relative;
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .spacer {
+    height: 0;
+  }
+
+    .bg-moon {
+    width: 160vw; /* 月の大きさ */
+    top: -80vw;   /* 月の上下位置 */
+    }
+
+ .town-fade {
+    width: 150svh;        /* 町の大きさ */
+    margin-left: -75svh; /* widthの半分のマイナス値 */
+    bottom: -120svh;      /* 町の上下位置 */
+  }
 }
