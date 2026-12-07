@@ -923,6 +923,7 @@ a.sakuhin:hover {
   height: 100%;
   object-fit: contain;
   cursor: pointer;
+  margin-top: 40px;
 }
 .website-img .zoom-icon {
   display: none;
@@ -1611,6 +1612,7 @@ header nav ul {
   width: 100%;
   height: auto;
   max-height: 65vh;
+  margin-top: 0;
 }
 
 }
