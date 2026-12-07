@@ -223,10 +223,12 @@
           <br>
 
           <p>
-            私のイニシャルの「NY」をミミズクで表現しました。<br>
+           広い視野で物事を捉え、本質を見極めながら、迷いなく自分らしい未来へ羽ばたいていけるように。そんな願いを込め、ミミズクをモチーフに制作しました。<br>
+
+自身のイニシャルである「NY」をミミズクのシルエットで表現しています。<br>
             本来は背中の羽根に隠れ、目立ちづらいミミズクの尾羽。
             それをあえて長く表現することで生まれる小さな違和感が、
-            見る人の視線を惹きつけ記憶に残ることを目指しました。
+            見る人の視線を惹きつけ記憶に残ることを目指しました。<br>
           </p>
         </div>
 
@@ -245,10 +247,13 @@
           <br>
 
           <p>
-            私のイニシャルの「NY」をミミズクで表現しました。<br>
+           広い視野で物事を捉え、本質を見極めながら、迷いなく自分らしい未来へ羽ばたいていけるように。そんな願いを込め、ミミズクをモチーフに制作しました。<br>
+
+自身のイニシャルである「NY」をミミズクのシルエットで表現しています。<br>
             本来は背中の羽根に隠れ、目立ちづらいミミズクの尾羽。
             それをあえて長く表現することで生まれる小さな違和感が、
-            見る人の視線を惹きつけ記憶に残ることを目指しました。
+            見る人の視線を惹きつけ記憶に残ることを目指しました。<br>
+
           </p>
         </div>
 
@@ -408,15 +413,22 @@
 
   <div class="modal-wrapper">     
     <div class="modal-content">
-      <div class="modal-img">
-      <img src="images/サイトイメージ.png" alt="サイトイメージ"></div>
+      <div class="modal-img website-img">
+  <a href="https://ny55225.github.io/clothera/index.html" target="_blank" rel="noopener noreferrer">
+    <img src="images/サイトイメージ.png" alt="サイトイメージ">
+  </a>
+</div>
       <div class="modal-bun">
       <p><br>使用ツール<div class="skill">VScode</div><br></p>
-      <p>あらかじめ用意された企画書をもとに、架空のファッションブランド「CLOTHÉRA」のWebサイトをグループで制作。<br>
+      <a href="https://ny55225.github.io/clothera/index.html"
+   target="_blank" rel="noopener noreferrer">
+  VIEW WEBSITE ↗
+</a><br>
+      あらかじめ用意された企画書をもとに、架空のファッションブランド「CLOTHÉRA」のWebサイトをグループで制作。<br>
 
 レイアウト設計、コーディング、メインビジュアルの動画制作を担当しました。<br>
 
-男女問わず洗練されたファッションを提案するブランドコンセプトに合わせ、上品な印象を与える游明朝を採用しました。装飾を最小限に抑えることで、衣類そのものの魅力を引き立て、洗練された世界観を表現しました。</p>
+男女問わず洗練されたファッションを提案するブランドコンセプトに合わせ、上品な印象を与える游明朝を採用。装飾を最小限に抑え、衣類そのものの魅力を引き立て洗練された世界観を表現しました。
 
     </div>
     </div>
@@ -460,7 +472,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const lightboxImg = document.getElementById('lightbox-img');
 
   // 1段階目の拡大
-  document.querySelectorAll('.modal-content img').forEach(img => {
+  document.querySelectorAll(".modal-content img:not(.website-img img)").forEach(img => {
     img.addEventListener('click', function (e) {
       e.stopPropagation();
 
