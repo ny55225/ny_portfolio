@@ -770,6 +770,16 @@ a.sakuhin:hover {
   font-size: clamp(12px, 1vw, 16px);
   line-height: 1.8;
   font-family: "Noto Sans JP", sans-serif;
+  overflow-wrap: anywhere; /* 追加 */
+}
+
+.modal-bun a {
+  color: #d4af37;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  font-size: clamp(14px, 1vw, 18px);
+  text-underline-offset: 3px;
 }
 
 .modal:target {
@@ -894,8 +904,28 @@ a.sakuhin:hover {
 }
 
 /* モーダル内の画像に拡大カーソルを表示 */
-.modal-content img {
+.modal-content img:not(.website-img img) {
   cursor: zoom-in;
+}
+
+.website-img a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.website-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: pointer;
+}
+.website-img .zoom-icon {
+  display: none;
 }
 
 
@@ -1383,10 +1413,11 @@ box-sizing: border-box;
   }
 
   .modal-img.timeline-img {
-    grid-template-columns: 1fr;
-    height: auto;
-    gap: 20px;
-  }
+  display: flex;
+  justify-content: center;
+  height: auto;
+  gap: 0;
+}
 
   .banner-nav {
     position: static;
@@ -1489,8 +1520,31 @@ box-sizing: border-box;
 }
 
 .timeline-half {
-  width: min(100%, 30vh);
+  width: fit-content;
+  max-width: 100%;
+  aspect-ratio: auto;
   margin-inline: auto;
+}
+
+/* 後半の画像を非表示 */
+.timeline-half.second-half {
+  display: none;
+}
+
+/* 分割を解除して画像全体を表示 */
+.timeline-half img {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+
+/* 拡大マークを表示 */
+.timeline-half.first-half::after {
+  display: block;
 }
 
   .zoom-icon,
@@ -1540,5 +1594,16 @@ header nav ul {
   .works .work7 {
     grid-column: span 2;
   }
+
+  .website-img,
+.website-img a {
+  height: auto;
+}
+
+.website-img img {
+  width: 100%;
+  height: auto;
+  max-height: 65vh;
+}
 
 }
