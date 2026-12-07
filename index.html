@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ポートフォリオサイトです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Jost:ital,wght@0,900;1,900&family=M+PLUS+1p:wght@100;300;400;700;800;900&family=Noto+Sans+JP&family=Zen+Kaku+Gothic+New:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+  .container_06 {
+    height: 300px;
+  }
+
+  .spacer {
+    height: 50vh;
+  }
+</style>
+<style>
+  .content {
+    visibility: hidden;
+  }
+</style>
+
+<script>
+  window.addEventListener('load', () => {
+    document.querySelector('.content').style.visibility = 'visible';
+  });
+</script>
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio</title>
+    
+
+</head>
+<body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#works">WORKS</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+
+    <!-- モバイル用ハンバーガーメニュー -->
+<div class="mobile-menu">
+
+  <input type="checkbox" id="menu-toggle">
+
+  <label for="menu-toggle" class="menu-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <nav class="mobile-nav">
+    <a href="#">HOME</a>
+    <a href="#works">WORKS</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+</div>
+
+    <div id="home"></div>
+<!-- 固定背景のコンテナ -->
+<div class="bg-wrapper">
+  <!-- 1. 星空（一番奥・固定） -->
+  <div class="bg-stars"></div>
+
+  <!-- 2. 月（上部中央・固定） -->
+  <img src="images/月.png" alt="月" class="bg-moon">
+
+<!-- 3. フクロウとタイトル -->
+  <div class="logo-group">
+    <img src="images/animekari.png" alt="ふくろう" class="bg-owl">
+    <h1 class="site-title">NODOKA YOMODA</h1>
+  </div>
+
+<!-- 4. 町並み（画面下部で回転） -->
+<div class="town-fade">
+  <div class="town-rotation rotate-target">
+    <img src="images/街.png" alt="町" class="bg-town">
+  </div>
+</div>
+</div>
+
+    <!-- スクロール -->
+<div class="container_06">
+  <a href="#" class="scroll-down_06">
+    <div class="circle-arrow"></div>
+    SCROLL
+  </a>
+</div>
+
+<!-- ここから下にスクロールするメインコンテンツ -->
+<main class="content">
+  <div class="main">
+  <section class="spacer"></section>
+   <div class="works" id="works">
+
+  <div class="sakuhin work1">
+    <h2><span>WORKS</span></h2>
+  </div>
+
+  <a href="#site" class="sakuhin work2 modal-open">
+    <p>Webサイト制作</p>
+    <p class="skill">HTML/CSS</p>
+  </a>
+
+  <a href="#pi" class="sakuhin work3 modal-open">
+    <p>PI計画[マーク]</p>
+    <p class="skill">Illustrator</p>
+  </a>
+
+  <a href="#parts" class="sakuhin work4 modal-open">
+    <p>ポートフォリオサイトパーツ</p>
+    <p class="skill">Illustrator</p>
+  </a>
+
+  <a href="#poster" class="sakuhin work5 modal-open">
+    <p>百貨店広告</p>
+    <p class="skill">Photoshop</p>
+  </a>
+
+  <a href="#banner" class="sakuhin work6 modal-open">
+    <p>バナー</p>
+    <p class="skill">Photoshop</p>
+  </a>
+
+   <a href="#nenpyo" class="sakuhin work7 modal-open">
+      <p>訓練校<BR>学習タイムライン</p>
+      <p class="skill">Canva</p>
+  </a>
+
+</div>
+  <section class="main-body" id="about">
+    <div class="about">
+      <div class="shokai">
+    <p>幼い頃からものづくりが好きで、中学生の頃には趣味でホームページを制作し、高校・大学では芸術やデザインを学びました。<br>
+社会人になってからは一度ものづくりから離れましたが、再び制作に携わりたいと考え、ブライダル業界でアルバムデザイナーとして3年間勤務しています。
+アルバムデザインを通して制作の楽しさを改めて実感し、表現の幅を広げるために職業訓練を受講。現在は Illustrator / Photoshop / HTML・CSS のスキルを磨いています。</p>
+<h3>SKILL</h3>
+<div class="about_skill">
+        <p class="skill">Photoshop</p>
+        <p class="skill">Illustrator</p>
+        <p class="skill">CLIP STUDIO</p>
+        <p class="skill">Canva</p>
+        <p class="skill">HTML/CSS</p></div></div>
+      <div class="jigazou">
+        <h2 aria-label="ABOUT">
+    <span>A</span><span>B</span><span>O</span><span>U</span><span>T</span>
+  </h2>
+      </div></div>
+  </section>
+
+
+  </div>
+</div>
+</main>
+
+  <!-- モーダル --> 
+   <div class="modal" id="nenpyo">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#banner" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#site" class="modal-next" aria-label="次の作品"></a>
+
+  <div class="modal-wrapper">    
+    <div class="modal-content">
+      <div class="modal-img timeline-img">
+
+  <div class="timeline-half first-half">
+    <img src="images/タイムライン.png" alt="学習年表 前半">
+  </div>
+
+  <div class="timeline-half second-half">
+    <img src="images/タイムライン.png" alt="学習年表 後半">
+  </div>
+
+</div>
+      <div class="modal-bun">
+      <p><br>使用ツール<div class="skill">Canva</div><br>
+        <p>訓練校での学びを整理し、タイムライン形式でまとめました。<br>
+知的で落ち着いた印象を与えるグレーを基調とし、学びへの意欲や情熱を表現するため、アクセントカラーにオレンジを取り入れています。<br>卒業は学びの終わりではなく、新たな学びへの通過点であるという思いを込め、あえてタイムラインの線をデザインの下端まで伸ばしました。</p></div>
+    </div>
+    <a href="#modal-open" class="close">CLOSE</a>
+  </div>
+</div>
+
+ <div class="modal" id="pi">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#site" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#parts" class="modal-next" aria-label="次の作品"></a>
+
+  <div class="modal-wrapper">
+    <div class="modal-content banner-switch">
+
+      <!-- 切り替え用 -->
+      <input type="radio" name="pi-tab" id="pi-tab1" checked>
+      <input type="radio" name="pi-tab" id="pi-tab2">
+
+      <!-- 作品1 -->
+      <div class="banner-panel banner-panel1">
+
+        <div class="modal-img">
+          <img src="images/PI計画.png" alt="PI計画1">
+        </div>
+
+        <div class="modal-bun">
+          <p>使用ツール</p>
+          <div class="skill">Illustrator</div>
+          <br>
+
+          <p>
+            私のイニシャルの「NY」をミミズクで表現しました。<br>
+            本来は背中の羽根に隠れ、目立ちづらいミミズクの尾羽。
+            それをあえて長く表現することで生まれる小さな違和感が、
+            見る人の視線を惹きつけ記憶に残ることを目指しました。
+          </p>
+        </div>
+
+      </div>
+
+      <!-- 作品2 -->
+      <div class="banner-panel banner-panel2">
+
+        <div class="modal-img">
+          <img src="images/PI計画2.png" alt="PI計画2">
+        </div>
+
+        <div class="modal-bun">
+          <p>使用ツール</p>
+          <div class="skill">Illustrator</div>
+          <br>
+
+          <p>
+            私のイニシャルの「NY」をミミズクで表現しました。<br>
+            本来は背中の羽根に隠れ、目立ちづらいミミズクの尾羽。
+            それをあえて長く表現することで生まれる小さな違和感が、
+            見る人の視線を惹きつけ記憶に残ることを目指しました。
+          </p>
+        </div>
+
+      </div>
+
+      <!-- 切り替えボタン -->
+      <div class="banner-nav">
+        <label for="pi-tab1">1</label>
+        <label for="pi-tab2">2</label>
+      </div>
+
+    </div>
+
+    <a href="#modal-open" class="close">CLOSE</a>
+  </div>
+</div>
+
+ <div class="modal" id="parts">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#pi" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#poster" class="modal-next" aria-label="次の作品"></a>
+
+  <div class="modal-wrapper">  
+    <div class="modal-content">
+        <div class="modal-img multi-img">
+        <img src="images/animekari.png" class="transparent-img" alt="フクロウ">
+    <img src="images/月.png" alt="月">
+    <img src="images/街.png" class="transparent-img" alt="街並み">
+    <img src="images/夜空.png" class="transparent-img" alt="星">
+  </div>
+      <div class="modal-bun">
+      <p><br>使用ツール<div class="skill">Illustrator</div><br>
+        <p>
+マークとして制作したミミズクからイメージを膨らませ、月を背に夜の街を飛ぶミミズクをコンセプトにサイトを制作しました。
+ミミズクと一緒にサイト内を飛び回るような感覚を楽しめるよう、スクロールに合わせて街が回転する仕掛けを取り入れています。<br>
+世界観を表現するため、各パーツはIllustratorで描き起こしました。</p>
+      </div></div>
+    <a href="#modal-open" class="close">CLOSE</a>
+  
+</div>
+</div>
+
+ <div class="modal" id="poster">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#parts" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#banner" class="modal-next" aria-label="次の作品"></a>
+
+  <div class="modal-wrapper">    
+    <div class="modal-content">
+      <div class="modal-img">
+      <img src="images/広告.png" alt="広告"></div>
+      <div class="modal-bun">
+      <p><br>使用ツール<div class="skill">Photoshop</div><br>
+      <p>高島屋の広告をもとに、文章はそのままに、ビジュアルとキャッチコピーを独自に再構成しました。<br>
+海鮮を中心とした広告のため、海を連想させる伝統文様「青海波」を背景に採用し、下部の海のイラストと組み合わせました。さらに、視覚的なインパクトを高めるため、アクセントとしてオレンジ色の円を上部に配置しました。</p>
+    </div></div>
+    <a href="#modal-open" class="close">CLOSE</a>
+  
+</div></div>
+
+
+
+ <div class="modal" id="banner">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#poster" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#nenpyo" class="modal-next" aria-label="次の作品"></a>
+
+<div class="modal-wrapper">
+  <div class="modal-content banner-switch">
+
+    <!-- 切り替え用ラジオボタン -->
+    <input type="radio" name="banner-tab" id="banner-tab1" checked>
+    <input type="radio" name="banner-tab" id="banner-tab2">
+
+    <!-- 切り替えボタン -->
+    <div class="banner-nav">
+      <label for="banner-tab1">1</label>
+      <label for="banner-tab2">2</label>
+    </div>
+
+    <!-- 作品1 -->
+    <div class="banner-panel banner-panel1">
+
+      <div class="modal-img multi-img pi">
+        <img src="images/バナー１.jpg" alt="">
+        <img src="images/バナー２.jpg" alt="">
+      </div>
+
+      <div class="modal-bun">
+        <p>使用ツール</p>
+        <div class="skill">Photoshop</div><br>
+        <p>
+架空のプログラミングスクール体験セミナーのバナーを制作しました。<br>
+「初心者OK」というコピーから、スキルアップを目指す10代～30代をターゲットに設定。気軽に参加できる雰囲気を演出するため、黄色を基調とした明るく親しみやすいデザインに仕上げました。<br>
+また、オンラインでも人とのつながりを感じられるよう、仲間と楽しく学ぶ様子を表現したフリー素材のイラストを使用しました。<br>
+        </p>
+      </div>
+
+    </div>
+
+    <!-- 作品2 -->
+    <div class="banner-panel banner-panel2">
+
+      <div class="modal-img banner-layout">
+
+  <!-- 横長バナー -->
+  <img src="images/バナー４.jpg"
+       class="banner-wide" alt="横長バナー">
+
+  <!-- 正方形バナー -->
+  <img src="images/バナー３.jpg"
+       class="banner-square" alt="正方形バナー">
+
+  <!-- 縦長バナー -->
+  <img src="images/バナー５.jpg"
+       class="banner-vertical" alt="縦長バナー">
+
+</div>
+
+      <div class="modal-bun">
+        <p>使用ツール</p>
+        <div class="skill">Photoshop</div><br>
+        <p>
+架空の北欧インテリアショップのセールバナーを制作しました。<br>
+北欧家具を好む20代～40代をターゲットに、北欧デザインの特徴であるシンプルさを意識して制作しました。トレンド感を取り入れつつ、北欧家具の落ち着きや温かみと調和するくすみカラーを採用しました。<br>
+また、横長・正方形のバナーでは、左から右への自然な視線の流れを意識し、文字情報を左側に配置しました。
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+  <a href="#modal-open" class="close">CLOSE</a>
+</div>
+</div>
+
+ <div class="modal" id="site">
+  <a href="#modal-open" class="modal-overlay"></a>
+
+  <!-- 前の作品へ -->
+  <a href="#nenpyo" class="modal-prev" aria-label="前の作品"></a>
+
+  <!-- 次の作品へ -->
+  <a href="#pi" class="modal-next" aria-label="次の作品"></a>
+
+  <div class="modal-wrapper">     
+    <div class="modal-content">
+      <div class="modal-img">
+      <img src="images/サイトイメージ.png" alt="サイトイメージ"></div>
+      <div class="modal-bun">
+      <p><br>使用ツール<div class="skill">VScode</div><br></p>
+      <p>あらかじめ用意された企画書をもとに、架空のファッションブランド「CLOTHÉRA」のWebサイトをグループで制作。<br>
+
+レイアウト設計、コーディング、メインビジュアルの動画制作を担当しました。<br>
+
+男女問わず洗練されたファッションを提案するブランドコンセプトに合わせ、上品な印象を与える游明朝を採用しました。装飾を最小限に抑えることで、衣類そのものの魅力を引き立て、洗練された世界観を表現しました。</p>
+
+    </div>
+    </div>
+    <a href="#modal-open" class="close">CLOSE</a></div>
+  
+</div></div>
+
+    <footer id="contact">
+        <a href="mailto:n.yomoda55225@icloud.com">
+  <img src="images/籠.png" alt="鳥かご"><br>mail:n.yomoda55225@icloud.com</a>
+        <br><br>
+        <small>&copy; 2026 NODOKA YOMODA</small>
+    </footer>
+
+    <script>
+  const town = document.querySelector('.town-rotation');
+
+  function rotateTown() {
+    if (!town) return;
+
+    const scrollY = window.scrollY;
+    const angle = scrollY * 0.05;
+
+    town.style.transform = `rotate(${angle}deg)`;
+  }
+
+  window.addEventListener('scroll', rotateTown, {
+    passive: true
+  });
+  
+
+  rotateTown();
+
+  const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+// モーダル内の画像をクリックすると拡大
+document.addEventListener('DOMContentLoaded', function () {
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+
+  // 1段階目の拡大
+  document.querySelectorAll('.modal-content img').forEach(img => {
+    img.addEventListener('click', function (e) {
+      e.stopPropagation();
+
+      lightboxImg.src = this.src;
+      lightboxImg.alt = this.alt;
+    
+      // 白背景のクラスを引き継ぐ
+    lightboxImg.classList.toggle(
+      'transparent-img',
+      this.classList.contains('transparent-img')
+    );
+      lightbox.classList.remove('zoomed');
+      lightbox.classList.add('active');
+    });
+  });
+
+  // 2段階目の拡大・縮小
+  lightboxImg.addEventListener('click', function (e) {
+    e.stopPropagation();
+
+    lightbox.classList.toggle('zoomed');
+
+    lightbox.scrollTop = 0;
+    lightbox.scrollLeft = 0;
+  });
+
+  // ライトボックスを
+  function closeLightbox() {
+    lightbox.classList.remove('active', 'zoomed');
+  }
+
+  // 背景・ボタンをクリック
+  lightbox.addEventListener('click', function (e) {
+    if (e.target !== lightboxImg) {
+      closeLightbox();
+    }
+  });
+
+  // Escキーで
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeLightbox();
+    }
+  });
+
+});
+
+window.addEventListener('load', async () => {
+
+  // フォントの読み込み完了を待つ
+  await document.fonts.ready;
+
+  const aboutTitle = document.querySelector('.jigazou');
+
+  const aboutObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting &&
+          entry.intersectionRatio >= 0.6) {
+
+        entry.target.classList.add('active');
+        aboutObserver.unobserve(entry.target);
+
+      }
+
+    });
+  }, {
+    threshold: 0.6
+  });
+
+  aboutObserver.observe(aboutTitle);
+
+});
+
+
+    const worksTitle = document.querySelector('.work1');
+
+  const worksObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        worksObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.9
+  });
+  
+  worksObserver.observe(worksTitle);
+
+function updateZoomIcons() {
+
+  // 既存の拡大マークを削除
+  document.querySelectorAll(".zoom-icon").forEach(icon => {
+    icon.remove();
+  });
+
+  document.querySelectorAll(
+    ".modal:target .modal-img img"
+  ).forEach(img => {
+
+    const parent = img.closest(".modal-img");
+
+    // タイムラインはCSSで個別に対応
+    if (parent.classList.contains("timeline-img")) return;
+
+    // 非表示の画像を除外
+    if (!img.getClientRects().length) return;
+    if (!img.naturalWidth) return;
+
+    // 拡大マークを追加
+    const icon = document.createElement("span");
+    icon.className = "zoom-icon";
+    parent.appendChild(icon);
+
+    // マーク追加後の画像サイズを取得
+    const rect = img.getBoundingClientRect();
+    const parentRect = parent.getBoundingClientRect();
+
+    if (!rect.width || !rect.height) {
+      icon.remove();
+      return;
+    }
+
+    // 実際に表示されている画像のサイズ
+    const scale = Math.min(
+      rect.width / img.naturalWidth,
+      rect.height / img.naturalHeight
+    );
+
+    const width = img.naturalWidth * scale;
+    const height = img.naturalHeight * scale;
+
+    const gap = window.innerWidth <= 768 ? 5 : 10;
+
+    // 画像の右下に配置
+    icon.style.left =
+      rect.left - parentRect.left +
+      (rect.width + width) / 2 -
+      icon.offsetWidth - gap + "px";
+
+    icon.style.top =
+      rect.top - parentRect.top +
+      (rect.height + height) / 2 -
+      icon.offsetHeight - gap + "px";
+  });
+}
+
+function refreshZoomIcons() {
+  requestAnimationFrame(() => {
+    requestAnimationFrame(updateZoomIcons);
+  });
+}
+
+window.addEventListener("load", refreshZoomIcons);
+window.addEventListener("resize", refreshZoomIcons);
+window.addEventListener("hashchange", refreshZoomIcons);
+
+document.addEventListener("change", refreshZoomIcons);
+
+document.addEventListener("transitionend", event => {
+  if (event.target.classList.contains("modal")) {
+    refreshZoomIcons();
+  }
+});
+
+document.querySelectorAll('.mobile-nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('menu-toggle').checked = false;
+  });
+});
+
+</script>
+
+<div id="lightbox" class="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+</body>
+</html>
