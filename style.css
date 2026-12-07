@@ -1376,7 +1376,13 @@ box-sizing: border-box;
     display: block;
 }
 
-.modal-bun p , .modal-bun {
+.modal .modal-bun {
+  width: 85%;
+  margin-inline: auto;
+  text-align: justify;
+}
+
+.modal-bun p {
   text-align: justify;
 }
 
@@ -1491,12 +1497,13 @@ box-sizing: border-box;
   }
 
   /* 説明文をボタンの下に配置 */
-  .banner-panel .modal-bun {
-    grid-column: 1;
-    grid-row: 3;
-    padding: 0;
-    margin: 0;
-  }
+ .banner-panel .modal-bun {
+  grid-column: 1;
+  grid-row: 3;
+  padding: 0;
+  margin: 0 auto;
+  width: 90%;
+}
 
     .modal-img.banner-layout {
     width: 100%;
