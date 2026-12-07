@@ -1633,6 +1633,6 @@ header nav ul {
  .town-fade {
     width: 150svh;        /* 町の大きさ */
     margin-left: -75svh; /* widthの半分のマイナス値 */
-    bottom: -120svh;      /* 町の上下位置 */
+    bottom: -105svh;      /* 町の上下位置 */
   }
 }
