@@ -212,12 +212,14 @@ nav ul{
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&display=swap');
 
 .container_06 {
-  height: 300px;
+  position: relative;
+  height: 100vh;
+  height: 100svh;
 }
 
 .scroll-down_06 {
   position: absolute;
-  bottom: 20px;
+  bottom: clamp(20px, 5svh, 50px);
   left: 50%;
   transform: translateX(-50%);
   text-align: center;
@@ -437,22 +439,29 @@ a.sakuhin:hover {
   border-radius: 20px;    /* 角丸 */
 }
 
-.work2 {
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url(images/サイトイメージ.png) center / cover no-repeat;
+.skill-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
 
-.work3 {
+.work2 {
   background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
     url(images/作品仮.png) center / cover no-repeat;
 }
 
+.work3 {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(images/月.png) center / 150% no-repeat;
+}
+
 .work4 {
   background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url(images/月.png) center / 110% no-repeat;
+    url(images/三面図.png)  40% 25% / 120% no-repeat;
 }
 
 .work5 {
@@ -470,7 +479,7 @@ a.sakuhin:hover {
 .work7 {
   background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url(images/タイムライン.png) center / cover no-repeat;
+    url(images/サイトイメージ.png) center / cover no-repeat;
 }
 
 
@@ -481,7 +490,7 @@ a.sakuhin:hover {
 }
 
 .spacer {
-  height: 50vh;
+  height: 0;
 }
 
 .main-body {
@@ -646,6 +655,16 @@ a.sakuhin:hover {
   outline: 3px solid #d7d7d7;
   outline-offset: 7px;
 }
+
+#chara .modal-img img {
+  outline: 3px solid #d7d7d7;
+  outline-offset: 7px;
+}
+
+.skill, .chara p {
+    display: flex;
+  gap: 2px; /* 要素同士の間隔 */
+} 
 
 /* 拡大マーク */
 
@@ -1204,6 +1223,28 @@ box-sizing: border-box;
   grid-column: 2;
 }
 
+/* キャラクター制作の作品切り替え */
+#chara .banner-panel {
+  display: none;
+}
+
+#chara-tab1:checked ~ .banner-panel1,
+#chara-tab2:checked ~ .banner-panel2,
+#chara-tab3:checked ~ .banner-panel3,
+#chara-tab4:checked ~ .banner-panel4 {
+  display: grid;
+}
+
+/* 選択中の切り替えボタン */
+#chara-tab1:checked ~ .banner-nav label[for="chara-tab1"],
+#chara-tab2:checked ~ .banner-nav label[for="chara-tab2"],
+#chara-tab3:checked ~ .banner-nav label[for="chara-tab3"],
+#chara-tab4:checked ~ .banner-nav label[for="chara-tab4"] {
+  background-color: rgb(35, 24, 21);
+  color: #fff;
+  transform: scale(1);
+}
+
 /* フッター */
 
 footer {
@@ -1615,7 +1656,7 @@ header nav ul {
   margin-top: 0;
 }
 
- .container_06 {
+  .container_06 {
     position: relative;
     height: 100vh;
     height: 100svh;
@@ -1634,5 +1675,16 @@ header nav ul {
     width: 190svh;        /* 町の大きさ */
     margin-left: -95svh; /* widthの半分のマイナス値 */
     bottom: -140svh;      /* 町の上下位置 */
+  }
+
+    #chara-tab1:checked ~ .banner-panel1,
+  #chara-tab2:checked ~ .banner-panel2,
+  #chara-tab3:checked ~ .banner-panel3,
+  #chara-tab4:checked ~ .banner-panel4 {
+    display: contents;
+  }
+
+  #chara .banner-nav {
+    gap: 15px;
   }
 }
