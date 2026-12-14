@@ -757,6 +757,95 @@ document.querySelectorAll('.mobile-nav a').forEach(link => {
   });
 });
 
+// モーダル内の作品を順番に切り替える
+const modalOrder = [
+  'pi',
+  'parts',
+  'chara',
+  'poster',
+  'banner',
+  'site'
+];
+
+document.querySelectorAll('.modal-prev, .modal-next').forEach(button => {
+  button.addEventListener('click', function (e) {
+
+    const modal = this.closest('.modal');
+    const currentIndex = modalOrder.indexOf(modal.id);
+
+    if (currentIndex === -1) return;
+
+    e.preventDefault();
+
+    const direction = this.classList.contains('modal-next') ? 1 : -1;
+
+    const tabs = Array.from(
+      modal.querySelectorAll('.banner-switch input[type="radio"]')
+    );
+
+    const activeIndex = tabs.findIndex(tab => tab.checked);
+    const nextIndex = activeIndex + direction;
+
+    // 同じモーダル内で作品を切り替える
+    if (nextIndex >= 0 && nextIndex < tabs.length) {
+      tabs[nextIndex].checked = true;
+      tabs[nextIndex].dispatchEvent(
+        new Event('change', { bubbles: true })
+      );
+      return;
+    }
+
+    // 前後のモーダルへ移動する
+    const nextModalIndex =
+      (currentIndex + direction + modalOrder.length) % modalOrder.length;
+
+    const nextModal = document.getElementById(
+      modalOrder[nextModalIndex]
+    );
+
+    const nextTabs = nextModal.querySelectorAll(
+      '.banner-switch input[type="radio"]'
+    );
+
+    // 右に進む場合は最初、左に戻る場合は最後の作品を表示
+    if (nextTabs.length > 0) {
+      const targetTab = direction === 1
+        ? nextTabs[0]
+        : nextTabs[nextTabs.length - 1];
+
+      targetTab.checked = true;
+      targetTab.dispatchEvent(
+        new Event('change', { bubbles: true })
+      );
+    }
+
+    location.hash = nextModal.id;
+  });
+});
+
+// WORKS一覧から開いた場合は最初の作品を表示
+document.querySelectorAll('.modal-open').forEach(link => {
+  link.addEventListener('click', function () {
+
+    const modal = document.getElementById(
+      this.hash.slice(1)
+    );
+
+    if (!modal) return;
+
+    const firstTab = modal.querySelector(
+      '.banner-switch input[type="radio"]'
+    );
+
+    if (firstTab) {
+      firstTab.checked = true;
+      firstTab.dispatchEvent(
+        new Event('change', { bubbles: true })
+      );
+    }
+  });
+});
+        
 </script>
 
 <div id="lightbox" class="lightbox">
