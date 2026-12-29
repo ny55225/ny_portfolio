@@ -792,6 +792,14 @@ a.sakuhin:hover {
   overflow-wrap: anywhere; /* 追加 */
 }
 
+.modal-bun p, .modal-bun h3 {
+    margin: 0;
+}
+
+.modal-bun .skill {
+    margin: 5em 0 5em 0 ;
+}
+
 .modal-bun a {
   color: #d4af37;
   font-weight: 700;
